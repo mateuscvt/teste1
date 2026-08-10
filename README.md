@@ -1,7 +1,7 @@
 <h1>Caixa Eletrônico</h1>
 
 <h2>Sobre</h2>
-<p>Caixa Eletrônico básico feito totalmente em Java</p>
+<p>Caixa Eletrônico com funções básicas feito totalmente em Java</p>
 
 <h2>Tecnologias</h2>
 <div>
